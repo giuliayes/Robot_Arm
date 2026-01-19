@@ -3,6 +3,8 @@ sorteze deseuri in mai multe categorii (demo: metal, carton, plastic), folosind 
 de inteligenta artificiala si sisteme embedded.
 Problema abordata este automatizarea procesului de sortare a deseurilor, care este in
 mod obisnuit realizat manual sau semi-automat.
+![project_setup](https://github.com/user-attachments/assets/d7508960-3044-4f52-97d3-598d9ea3ebc7)
+
 Solutia propusa combina:
 • recunoastere vizuala folosind un model de machine learning;
 • un brat robotic cu mai multe grade de libertate;
